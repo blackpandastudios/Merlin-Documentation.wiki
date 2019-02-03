@@ -10,7 +10,7 @@
 		* [Inno Script](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-script)
 		* [Inno Section](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-section)
 		* [Inno Line](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-line)
-	* [Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#events)
+	* [Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#unity-events)
 		* [Build Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Events#build-events)
 		* [Installer Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Events#installer-events)
 	* [Compiler Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Compiler-events)
