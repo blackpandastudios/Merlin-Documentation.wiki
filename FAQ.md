@@ -2,7 +2,7 @@
 
 Inno only supports .ico files for the installer and uninstaller icons, firstly save or convert your logo into the .ico format.
 
-![Setting Icon File GIF](https://gyazo.com/086f1ae2ccff75cbfd16cbe59988ac72)
+![Setting Icon File GIF](https://i.gyazo.com/086f1ae2ccff75cbfd16cbe59988ac72.gif)
 
 2. 
 
