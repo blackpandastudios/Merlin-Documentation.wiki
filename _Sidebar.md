@@ -9,3 +9,5 @@
 		* [Inno Script](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-script)
 		* [Inno Compiler](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-compiler)
 		* [Inno Section](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-section)
+	* [Build Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#build-events)
+	* [Installer Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#installer-events)
