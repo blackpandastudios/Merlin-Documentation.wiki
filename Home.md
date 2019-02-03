@@ -3,4 +3,4 @@
 [Merlin Overview](#headers)  
 
 <a name="headers"/>
-## Merlin Overview
+# Merlin Overview
