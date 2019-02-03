@@ -4,7 +4,7 @@
     * [Importing Merlin](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#importing-merlind)
     * [Building your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#building-your-first-installer)
     * [Customize your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#customizing-your-installer)
-*[Scripting](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ/Scripting)
+* [Scripting](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ/Scripting)
 	* [Inno Namespace](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-namespace)
 		* [Inno Script](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-script)
 		* [Inno Compiler](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-compiler)
