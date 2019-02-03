@@ -3,3 +3,4 @@
 * [Getting Started](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started)
     * [Importing Merlin](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#importing-merlind)
     * [Building your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#building-your-first-installer)
+    * [Customize your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#customizing-your-installer)
