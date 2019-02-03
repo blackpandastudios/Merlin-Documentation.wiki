@@ -1,6 +1,6 @@
 # Merlin - Installer and Build Automation.
 ## Table of Contents  
-[Merlin Overview](#headers)  
+[Merlin Overview](#overview)  
 
-<a name="headers"/>
+<a name="overview"/>
 # Merlin Overview
