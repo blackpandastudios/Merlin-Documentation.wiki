@@ -1,4 +1,4 @@
-1. **How can I change the icon for my installer/uninstaller?**
+# 1. **How can I change the icon for my installer/uninstaller?**
 
 Inno only supports .ico files for the installer and uninstaller icons, firstly save or convert your logo into the .ico format.
 
