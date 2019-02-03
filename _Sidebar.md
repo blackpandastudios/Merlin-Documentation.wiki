@@ -1,5 +1,5 @@
 * [Home](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Home)
 * [FAQ](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ)
 * [Getting Started](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started)
-    * [Importing Merlin](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started)
-    * [Building your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started)
+    * [Importing Merlin](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#importing-merlind)
+    * [Building your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#building-your-first-installer)
