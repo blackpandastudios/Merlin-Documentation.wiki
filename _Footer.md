@@ -1,1 +1,1 @@
-|    [Website](http://www.blackpandastudios.com)    |    Our Assets    |    Facebook    |    Instagram    |    YouTube    | 
+|    [Website](http://www.blackpandastudios.com)    |    [Our Assets](https://assetstore.unity.com/publishers/29208)    |    [Facebook](https://www.facebook.com/BlackPandaStudiosVR/)    |    [Instagram](https://www.instagram.com/blackpandastudiosvr/)    |    [YouTube](https://www.youtube.com/user/BlackPandaStudios1)    | 
