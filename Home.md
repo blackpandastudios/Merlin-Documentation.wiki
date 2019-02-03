@@ -1,6 +1,2 @@
 # Merlin - Installer and Build Automation.
-## Table of Contents  
-[Merlin Overview](#overview)  
-
-<a name="overview"/>
-## Merlin Overview
+Welcome to the **Merlin** wiki. Here you can find our FAQ, Gettings Started.
