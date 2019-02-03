@@ -4,3 +4,4 @@ Importing Merlin is easy, just import the package into any project. If you don't
 ## Installer Settings Window
 ### Simple
 ### Advanced
+#Customizing your Installer
