@@ -26,6 +26,6 @@ todo:
 
 todo:
 
-## 6. **How to I add a EULA to my Installer?**
+## 6. **How do I add a EULA to my Installer?**
 
 todo:
