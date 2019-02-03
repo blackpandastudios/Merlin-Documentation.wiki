@@ -1,7 +1,2 @@
-Welcome to the Merlin-Documentation wiki!
-```C#
-public void newThing() 
-{
-
-}
-```
+# Merlin - Installer and Build Automation.
+## Overview
