@@ -2,5 +2,5 @@
 
 This wiki contains Information on how to correctly import & use Merlin in your Unity Project.
 
-* To get started, look at [[Getting Started]]
+* New to Merlin? check out our [[Getting Started]] guide.
 * See our [[FAQ|FAQ]] for Frequently Asked Questions.
