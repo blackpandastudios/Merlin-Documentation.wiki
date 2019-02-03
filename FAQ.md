@@ -1,6 +1,6 @@
 # Overview
 
-[Changing Installer/Unistaller Icon](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ#1-how-can-i-change-the-icon-for-my-installeruninstaller)
+[Changing Installer/Unistaller Icon](#1-how-can-i-change-the-icon-for-my-installeruninstaller)
 
 ## 1. **How can I change the icon for my installer/uninstaller?**
 
