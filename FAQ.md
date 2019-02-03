@@ -1,6 +1,10 @@
 # Overview
 
-[Changing Installer/Unistaller Icon](#1-how-can-i-change-the-icon-for-my-installeruninstaller)
+1. [Changing Installer/Unistaller Icon](#1-how-can-i-change-the-icon-for-my-installeruninstaller)
+2. [Adding a EULA to my installer](#2-how-do-i-add-a-eula-to-my-installer)
+3. [Change images in the Installer](#3-how-can-i-change-the-images-in-the-final-installer)
+4. [Remove folders created at runtime in Uninstaller](#4-how-do-i-remove-folders-created-at-run-time-in-the-uninstaller)
+5. [Adding Firewall Rules](#5-how-can-i-add-firewall-rules-in-my-installer)
 
 ## 1. **How can I change the icon for my installer/uninstaller?**
 
@@ -23,9 +27,5 @@ todo:
 todo:
 
 ## 5. **How can I add Firewall rules in my Installer?**
-
-todo:
-
-## 6. **How do I add a EULA to my Installer?**
 
 todo:
