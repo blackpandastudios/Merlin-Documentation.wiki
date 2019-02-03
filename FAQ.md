@@ -1,5 +1,7 @@
 # Overview
 
+[Changing Installer/Unistaller Icon](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ#1-how-can-i-change-the-icon-for-my-installeruninstaller)
+
 ## 1. **How can I change the icon for my installer/uninstaller?**
 
 Inno only supports .ico files for the installer and uninstaller icons, firstly save or convert your logo into the .ico format.
