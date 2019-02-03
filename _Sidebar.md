@@ -6,9 +6,14 @@
     * [Customize your Installer](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Getting-Started#customizing-your-installer)
 * [Scripting](https://github.com/blackpandastudios/Merlin-Documentation/wiki/FAQ/Scripting)
 	* [Inno Namespace](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-namespace)
-		* [Inno Script](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-script)
 		* [Inno Compiler](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-compiler)
+		* [Inno Script](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-script)
 		* [Inno Section](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-section)
+		* [Inno Line](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#inno-line)
 	* [Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#events)
 		* [Build Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#build-events)
 		* [Installer Events](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#installer-events)
+	* [Compiler Events]
+		* [On Failure](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#on-failure)
+		* [On Success](https://github.com/blackpandastudios/Merlin-Documentation/wiki/Scripting#on-success)
+		
