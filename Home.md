@@ -5,4 +5,4 @@ This wiki contains Information on how to correctly import & use [Merlin](https:/
 * New to Merlin? check out our [[Getting Started]] guide.
 * See our [[FAQ|FAQ]] for Frequently Asked Questions.
 * Wiki didn't solve your issue? Contact our support team at support@blackpandastudios.com.
-* For other business Enquiries, 
+* For other business inquiries, please email joel@blackpandastudios.com
