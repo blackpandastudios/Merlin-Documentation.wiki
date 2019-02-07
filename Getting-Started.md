@@ -1,3 +1,5 @@
+# Prerequisites 
+Download and Install [Inno](http://www.jrsoftware.org/download.php/is.exe)
 # Importing Merlin
 Importing Merlin is easy, just import the package into any project. If you don't like where Merlin is located in your projects folder, that's ok, it's safe to move if you move the entire folder, nothing will break.
 # Building your first Installer
