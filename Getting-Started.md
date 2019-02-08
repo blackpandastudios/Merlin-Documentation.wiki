@@ -7,5 +7,11 @@ Building your first basic installer is as easy as hitting build & compile in the
 ## Installer Settings Window
 To open press **ctrl+shift+i** or go to **File>Installer Build Settings**
 ### Build
+The build tab is where the most basic settings can be changed, with its main purpose being to build and compile the installer based on the data you have set up  in the Installer Settings Tab.
 ### Installer Settings
+**Regular Settings:**
+todo:
+**Inno Script Sections:**
+todo:
 # Customizing your Installer
+todo:
